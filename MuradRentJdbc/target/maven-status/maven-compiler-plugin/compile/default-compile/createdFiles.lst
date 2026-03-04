@@ -1,0 +1,8 @@
+az\perfect\main\dao\inter\CustomerDaoInter.class
+az\perfect\main\entity\Car.class
+az\perfect\main\MuradRentJdbc.class
+az\perfect\main\dao\impl\CarDaoImpl.class
+az\perfect\main\config\AbstractDao.class
+az\perfect\main\entity\Customer.class
+az\perfect\main\dao\inter\CarDaoInter.class
+az\perfect\main\config\Context.class
